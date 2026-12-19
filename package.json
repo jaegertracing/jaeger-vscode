@@ -41,13 +41,12 @@
 	"scripts": {
 		"vscode:prepublish": "npm run compile",
 		"compile": "tsc -p ./",
-		"lint": "tslint -p ./",
+		"lint": "tsc --noEmit -p ./",
 		"watch": "tsc -w -p ./"
 	},
 	"dependencies": {},
 	"devDependencies": {
 		"@types/node": "^10.5.2",
-		"tslint": "^5.16.0",
 		"typescript": "^3.5.1",
 		"@types/vscode": "^1.38.0"
 	}
